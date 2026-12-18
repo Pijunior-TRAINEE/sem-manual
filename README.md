@@ -179,35 +179,6 @@ sem-manual/
 
 ---
 
-## Para a organização
-
-### Antes da tarde
-
-- [ ] Formar as equipes, misturando perfis e experiência.
-- [ ] Conferir se as fontes de dados da proposta continuam no ar e gratuitas.
-- [ ] Imprimir ou compartilhar o `proposta.pdf` e o `avaliacao.md` com os mentores (o `avaliacao.md` vem do drive interno).
-- [ ] Testar a projeção para as apresentações.
-
-### Depois da tarde
-
-- [ ] Revisar os PRs, deixar comentários e fazer o merge na `main`. O merge registra a entrega, não é uma aprovação.
-- [ ] Preencher a ficha de cada equipe no `avaliacao.md` e guardar no drive interno.
-- [ ] Anotar o que mudar na proposta para a próxima turma.
-
-### Criar um novo desafio
-
-1. Crie a pasta `desafio-0X-<nome-curto>/` com `entregas/.gitkeep`, `README.md`, `proposta.tex` e `avaliacao.md`.
-2. Escreva a proposta com o modelo LaTeX das propostas existentes, que usa a identidade visual da Pi Júnior.
-3. Gere o PDF dentro da pasta do desafio e commite o `.tex` e o `.pdf`:
-
-   ```bash
-   cd desafio-0X-<nome-curto>
-   pdflatex proposta.tex && pdflatex proposta.tex
-   ```
-
-4. Resolva o desafio antes, cronometrando, para confirmar que um MVP cabe em uma tarde, sem serviço pago.
-5. Adicione o desafio à tabela "Os desafios" deste README.
-
 ### Material de apoio
 
 O conteúdo de base (Python, `uv`, Git, GitHub, HTML, JavaScript, DevTools…) fica na [**Pi lib**](https://pijunior-ufmg.github.io/pi-lib/). As trilhas de [Dados](https://pijunior-trainee.github.io/trainee-dados/), [IA](https://pijunior-trainee.github.io/trainee-ia/) e Web (`trainee-web`, em publicação) cobrem o que os desafios usam.
