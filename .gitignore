@@ -1,0 +1,28 @@
+# Avaliação interna: vai só para o drive da equipe, nunca para o Git
+*/avaliacao.md
+
+# Segredos (tokens do Telegram, chaves de API)
+.env
+*.env
+!.env.exemplo
+
+# Python e ambientes
+__pycache__/
+.venv/
+*.pyc
+
+# Dados grandes baixados durante o desafio
+*.sqlite3
+*.db
+dados-brutos/
+
+# Arquivos auxiliares do LaTeX (o PDF é versionado)
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+
+.DS_Store
